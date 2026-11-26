@@ -579,6 +579,18 @@ footer .lien-he a:hover{text-decoration:underline}
   .tt-heo .heo{font-size:76px}
   .tt-tong b{font-size:19px}.tt-tong .tien b{font-size:25px}
 }
+/* thanh đăng ký giữa trang: máy tính cũng hiện, dạng viên thuốc căn giữa đáy */
+@media (min-width:761px){
+  .thanh-day{display:flex;position:fixed;left:0;right:0;margin:0 auto;width:min(560px,calc(100% - 40px));bottom:22px;z-index:60;
+    align-items:center;gap:8px;padding:8px 8px 8px 24px;border-radius:999px;background:rgba(255,255,255,.97);backdrop-filter:blur(12px);
+    border:1px solid var(--vien);box-shadow:0 10px 28px rgba(0,0,0,.18);
+    transform:translateY(160%);opacity:0;pointer-events:none;transition:transform .3s,opacity .3s}
+  .thanh-day.hien{transform:none;opacity:1;pointer-events:auto}
+  .thanh-day .chu{flex:1;min-width:0;font-size:15.5px;font-weight:800;line-height:1.25;color:var(--muc)}
+  .thanh-day .chu em{font-style:normal;color:var(--la-dam)}
+  .thanh-day .nut{width:auto;flex:none;padding:12px 22px;font-size:15px}
+  .thanh-day .tat{flex:none;width:34px;height:34px;border:0;border-radius:50%;background:#EEF1EE;color:var(--xam);font-size:19px;line-height:1;cursor:pointer}
+}
 </style>
 </head>
 <body>
@@ -620,8 +632,6 @@ footer .lien-he a:hover{text-decoration:underline}
     <a href="#sach">Sách nổi bật</a>
     <a href="#meo">Mẹo ra đơn</a>
     <a href="#hoi-dap">Hỏi đáp</a>
-    <a class="nut-nav" href="https://bit.ly/aff-Shopee" target="_blank" rel="noopener">ĐK Shopee</a>
-    <a class="nut-nav" href="https://bit.ly/aff-Tiktok" target="_blank" rel="noopener">ĐK TikTok</a>
   </div>
 </nav>
 
@@ -909,7 +919,7 @@ footer .lien-he a:hover{text-decoration:underline}
 </section>
 
 <!-- ============ CTA CUỐI ============ -->
-<div class="cta-cuoi">
+<div id="dang-ky" class="cta-cuoi">
   <div class="khung">
     <span class="nhan-muc">Bắt đầu hôm nay</span>
     <h2>Cuốn sách bạn vừa đọc xong có thể là thu nhập tháng này.</h2>
@@ -935,7 +945,7 @@ footer .lien-he a:hover{text-decoration:underline}
 <!-- Thanh đăng ký cố định — chỉ hiện trên điện thoại -->
 <div class="thanh-day" id="thanh-day">
   <div class="chu">Trở thành affiliate Happy Live, nhận <em>10%</em> hoa hồng</div>
-  <a class="nut shopee nho" href="#chon-kenh">Đăng ký ngay</a>
+  <a class="nut shopee nho" href="#dang-ky">Đăng ký ngay</a>
   <button class="tat" type="button" aria-label="Tắt thanh này">×</button>
 </div>
 
